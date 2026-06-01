@@ -1,0 +1,6 @@
+{
+  "name": "ChronoNote",
+  "description": "Ultra-premium offline-first Productivity & Knowledge Management engine with local semantic search, document versioning, and custom focus tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
