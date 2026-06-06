@@ -22,6 +22,11 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "My Application"
+rootProject.name = "Rozmora"
 
 include(":app")
+include(":feature:voice-parser")
+include(":feature:rozmora-grid")
+
+project(":feature:voice-parser").projectDir = file("feature/voice-parser")
+project(":feature:rozmora-grid").projectDir = file("feature/rozmora-grid")
