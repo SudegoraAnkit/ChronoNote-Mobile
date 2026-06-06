@@ -1,0 +1,8 @@
+com.ankitsudegora.feature.rozmoragrid.rozmora-grid-pngs-0 D:\2026\Project\ChronoNote-Mobile\feature\rozmora-grid\build\generated\res\pngs\release
+com.ankitsudegora.feature.rozmoragrid.rozmora-grid-updated_navigation_xml-1 D:\2026\Project\ChronoNote-Mobile\feature\rozmora-grid\build\generated\updated_navigation_xml\release
+com.ankitsudegora.feature.rozmoragrid.rozmora-grid-mergeReleaseResources-2 D:\2026\Project\ChronoNote-Mobile\feature\rozmora-grid\build\intermediates\incremental\release\mergeReleaseResources\merged.dir
+com.ankitsudegora.feature.rozmoragrid.rozmora-grid-mergeReleaseResources-3 D:\2026\Project\ChronoNote-Mobile\feature\rozmora-grid\build\intermediates\incremental\release\mergeReleaseResources\stripped.dir
+com.ankitsudegora.feature.rozmoragrid.rozmora-grid-release-4 D:\2026\Project\ChronoNote-Mobile\feature\rozmora-grid\build\intermediates\merged_res\release\mergeReleaseResources
+com.ankitsudegora.feature.rozmoragrid.rozmora-grid-release-5 D:\2026\Project\ChronoNote-Mobile\feature\rozmora-grid\build\intermediates\packaged_res\release\packageReleaseResources
+com.ankitsudegora.feature.rozmoragrid.rozmora-grid-main-6 D:\2026\Project\ChronoNote-Mobile\feature\rozmora-grid\src\main\res
+com.ankitsudegora.feature.rozmoragrid.rozmora-grid-release-7 D:\2026\Project\ChronoNote-Mobile\feature\rozmora-grid\src\release\res
